@@ -21,6 +21,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v1.30.5 | [`v1.30.5`](https://github.com/chainguard-actions/reviewdog-action-misspell/tree/v1.30.5) | [`f424fed`](https://github.com/reviewdog/action-misspell/commit/f424fed50ff8c448c1100c2d35d5d72a8ad08e49) | [`HARDENING.md`](https://github.com/chainguard-actions/reviewdog-action-misspell/blob/v1.30.5/HARDENING.md) |
 | v1.31.0 | [`v1.31.0`](https://github.com/chainguard-actions/reviewdog-action-misspell/tree/v1.31.0) | [`c846b6b`](https://github.com/reviewdog/action-misspell/commit/c846b6b0996029d2d39540c8ffebebbd957072db) | [`HARDENING.md`](https://github.com/chainguard-actions/reviewdog-action-misspell/blob/v1.31.0/HARDENING.md) |
 | v1.31.1 | [`v1.31.1`](https://github.com/chainguard-actions/reviewdog-action-misspell/tree/v1.31.1) | [`ebdfc46`](https://github.com/reviewdog/action-misspell/commit/ebdfc4655a67997a255a63b9e4b71abf32c98e6b) | [`HARDENING.md`](https://github.com/chainguard-actions/reviewdog-action-misspell/blob/v1.31.1/HARDENING.md) |
+| v1.31.2 | [`v1.31.2`](https://github.com/chainguard-actions/reviewdog-action-misspell/tree/v1.31.2) | [`e7d3587`](https://github.com/reviewdog/action-misspell/commit/e7d3587f2dc1c4648266ac00a4ab7142273e8300) | [`HARDENING.md`](https://github.com/chainguard-actions/reviewdog-action-misspell/blob/v1.31.2/HARDENING.md) |
 
 ## Privacy
 
